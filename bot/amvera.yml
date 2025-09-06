@@ -1,0 +1,12 @@
+version: null
+meta:
+  environment: python
+  toolchain:
+    name: pip
+    version: "3.10"
+build:
+  requirementsPath: requarement.txt
+run:
+  scriptName: main.py
+  persistenceMount: /data
+  containerPort: 80
